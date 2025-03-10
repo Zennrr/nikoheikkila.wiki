@@ -1,1 +1,5 @@
-Welcome to the nikoheikkila wiki!
+# Project info
+TBA
+
+# Ways of working
+TBA
