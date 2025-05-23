@@ -15,9 +15,3 @@ npm install
 
 # Run the development server
 npm run dev´´´
-
-# Development
-TBA
-
-# Production
-TBA
