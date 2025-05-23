@@ -21,6 +21,12 @@
 # Non-functional Requirements
 
 ## Performance
-- Pages must load in under 2 seconds on desktop (good internet connection)
-- Pages must achieve a Lighthouse performance score of at least 90
-- Images must be optimized for web delivery
+
+- **Image Optimization**: Use Next.js Image component for optimized image loading
+- **Code Splitting**: Automatic code splitting for improved performance
+- **Client-Side Navigation**: Fast navigation between pages without full page reloads
+
+## SEO
+
+- **Metadata**: Custom metadata for each page using Next.js metadata API
+- **Static Generation**: Pre-rendered HTML for improved SEO
