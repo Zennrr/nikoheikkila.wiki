@@ -7,13 +7,18 @@
 - **TailwindCSS**: Utility-first CSS framework for styling
 
 ## Content Management
-- **MDX**: Markdown + JSX for content creation
-- **Next-MDX-Remote**: Parses and renders MDX content
+- **Outstatic**: Git-based CMS for Next.js
+- **MDX**: Extended Markdown format for React components in content
+- **Gray Matter**: Front matter parsing for MDX files
 
 ## Development Tools
 - **ESLint**: JavaScript and TypeScript linting
 - **Prettier**: Code formatting
 - **Husky**: Git hooks for pre-commit quality checks
 
-# Hosting
-TBA
+## Testing
+- **Playwright**: End-to-end testing framework
+
+## Hosting
+- **Vercel**: Platform for deploying Next.js applications
+- **GitHub**: Version control and code hosting
