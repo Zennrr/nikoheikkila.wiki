@@ -2,7 +2,7 @@
 
 To set up a local development environment:
 
-```bash
+``bash
 # Clone the repository
 git clone https://github.com/Zennrr/nikoheikkila.git
 cd nikoheikkila
@@ -14,7 +14,7 @@ cd blog
 npm install
 
 # Run the development server
-npm run dev```
+npm run dev``
 
 # Development
 TBA
