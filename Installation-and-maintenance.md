@@ -2,7 +2,7 @@
 
 To set up a local development environment:
 
-``bash
+```bash
 # Clone the repository
 git clone https://github.com/Zennrr/nikoheikkila.git
 cd nikoheikkila
